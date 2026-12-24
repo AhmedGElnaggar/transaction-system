@@ -4,6 +4,12 @@ A full-stack financial transaction platform built with Spring Boot and vanilla J
 
 ![Java](https://img.shields.io/badge/Java-17-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0.2-green) ![H2](https://img.shields.io/badge/Database-H2-blue) ![Security](https://img.shields.io/badge/Spring%20Security-BCrypt-red)
 
+## Screenshots
+
+![Transaction ledger dashboard, light mode (demo data)](Transaction_Ledger_Redesign_Light.png)
+
+![Transaction ledger dashboard, dark mode (demo data)](Transaction_Ledger_Redesign_Dark.png)
+
 ## Features
 
 - **REST API** — full CRUD endpoints for transactions built with Spring Boot
